@@ -1,0 +1,29 @@
+{
+  "name": "data-center-script",
+  "version": "0.0.0",
+  "description": "data-center-script",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "schlibra",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tweakpane/core": "^2.0.5",
+    "cross-env": "^10.1.0",
+    "terser": "^5.51.2",
+    "vite": "^8.3.6",
+    "vite-plugin-monkey": "^8.1.1",
+    "webpack": "^5.112.2",
+    "webpack-cli": "^7.3.1",
+    "webpack-userscript": "^3.2.3"
+  },
+  "dependencies": {
+    "crypto-js": "^4.1.1",
+    "jquery": "^4.0.0",
+    "tweakpane": "^4.0.5"
+  }
+}
