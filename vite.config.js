@@ -9,7 +9,7 @@ export default {
             userscript: {
                 name: 'data-center-script',
                 namespace: 'https://schhz.cn',
-                version: '1.0.1',
+                version: '1.0.2',
                 description: 'data-center-script',
                 author: 'schlibra',
                 match: [

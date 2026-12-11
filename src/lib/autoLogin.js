@@ -1,5 +1,5 @@
 import {decrypt} from "./crypt";
-import {do1panelLogin, doQinglongLogin, doSiyuanNoteLogin, doV2rayaLogin} from "../sites";
+import {do1panelLogin, doOpenListLogin, doQinglongLogin, doSiyuanNoteLogin, doV2rayaLogin} from "../sites";
 
 export function initAutoLogin() {
     function onMessage(e) {
@@ -31,6 +31,9 @@ export function initAutoLogin() {
                         break
                     case "qinglong":
                         doQinglongLogin(autoLoginData)
+                        break
+                    case "openlist":
+                        doOpenListLogin(autoLoginData)
                         break
                 }
             }

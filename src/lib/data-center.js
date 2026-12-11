@@ -8,8 +8,8 @@ export function initDataCenter() {
             meta.name = 'sch-data-center-script'
             meta.content = JSON.stringify({
                 status: true,
-                autoLoginSupportSites: ['1panel', 'v2raya', 'siyuannote', 'qinglong'],
-                version: "1.0.1"
+                autoLoginSupportSites: ['1panel', 'v2raya', 'siyuannote', 'qinglong', 'openlist'],
+                version: "1.0.2"
             })
 
             document.head.appendChild(meta)
